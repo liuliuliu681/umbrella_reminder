@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 4×2+ 丰富布局：大图标 + 提醒 + 装饰光晕 + 完整信息 -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/widget_bg_sunny">
+
+    <!-- 装饰光晕（大尺寸专属） -->
+    <ImageView
+        android:id="@+id/widget_glow"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-8dp"
+        android:src="@drawable/widget_glow_sunny"
+        android:scaleType="fitCenter"
+        android:alpha="0.6" />
+
+    <ImageView
+        android:id="@+id/widget_icon"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="4dp"
+        android:src="@drawable/ic_widget_sun"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/widget_tip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/widget_icon"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="12dp"
+        android:text="打开 App 完成初始化"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:ellipsize="end" />
+
+    <TextView
+        android:id="@+id/widget_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="长按桌面添加小部件"
+        android:textSize="12sp"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+</RelativeLayout>

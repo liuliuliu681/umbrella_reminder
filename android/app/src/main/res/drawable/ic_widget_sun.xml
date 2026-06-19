@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 太阳图标（增强版）— 更大视觉重量，适配 48dp+ Widget 中心位置 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 外层光晕 -->
+    <path
+        android:fillColor="#18FFB74D"
+        android:pathData="M12,3 C16.97,3 21,7.03 21,12 C21,16.97 16.97,21 12,21 C7.03,21 3,16.97 3,12 C3,7.03 7.03,3 12,3 Z" />
+    <!-- 太阳本体 -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M12,6 C15.314,6 18,8.686 18,12 C18,15.314 15.314,18 12,18 C8.686,18 6,15.314 6,12 C6,8.686 8.686,6 12,6 Z" />
+    <!-- 中心高光 -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M12,9 C13.657,9 15,10.343 15,12 C15,13.657 13.657,15 12,15 C10.343,15 9,13.657 9,12 C9,10.343 10.343,9 12,9 Z" />
+    <!-- 光芒 ×8 — 更长的射线 -->
+    <path
+        android:strokeColor="#FFB74D"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M12,1 L12,4 M12,20 L12,23 M1,12 L4,12 M20,12 L23,12" />
+    <path
+        android:strokeColor="#FFB74D"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M4.22,4.22 L6.34,6.34 M17.66,17.66 L19.78,19.78 M4.22,19.78 L6.34,17.66 M17.66,6.34 L19.78,4.22" />
+</vector>

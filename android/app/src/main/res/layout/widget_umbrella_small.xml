@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2×2: 大图标 + 核心提醒 + 极简辅助信息
+     设计目标: 不看文字，只看颜色和图标，就知道是否需要带伞 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    android:background="@drawable/widget_bg_sunny"
+    android:orientation="vertical"
+    android:gravity="center_horizontal">
+
+    <!-- 顶部：城市 · 温度（极简，10sp） -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/widget_city"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="10sp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:alpha="0.65" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" · "
+            android:textSize="10sp"
+            android:alpha="0.45" />
+
+        <TextView
+            android:id="@+id/widget_temp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--°"
+            android:textSize="10sp"
+            android:maxLines="1"
+            android:alpha="0.65" />
+    </LinearLayout>
+
+    <!-- 中心：大图标（48dp 视觉锚点，不看文字也能判断晴雨） -->
+    <ImageView
+        android:id="@+id/widget_icon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        android:src="@drawable/ic_widget_sun"
+        android:scaleType="fitCenter" />
+
+    <!-- 核心提醒（最大文字，16sp bold，一眼决策） -->
+    <TextView
+        android:id="@+id/widget_tip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="打开 App"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+    <!-- 底部：降雨时间（辅助信息，10sp） -->
+    <TextView
+        android:id="@+id/widget_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="--"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:alpha="0.55" />
+
+</LinearLayout>
